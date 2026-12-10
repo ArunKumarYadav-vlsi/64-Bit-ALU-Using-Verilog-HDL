@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="alu64_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="alu64_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="363.501 ns"></ZoomEndTime>
+      <Cursor1Time time="20.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="144"></NameColumnWidth>
+      <ValueColumnWidth column_width="132"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="32" />
+   <wvobject fp_name="/alu64_tb/b" type="array">
+      <obj_property name="ElementShortName">b[63:0]</obj_property>
+      <obj_property name="ObjectShortName">b[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/op" type="array">
+      <obj_property name="ElementShortName">op[4:0]</obj_property>
+      <obj_property name="ObjectShortName">op[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/result" type="array">
+      <obj_property name="ElementShortName">result[63:0]</obj_property>
+      <obj_property name="ObjectShortName">result[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/zero" type="logic">
+      <obj_property name="ElementShortName">zero</obj_property>
+      <obj_property name="ObjectShortName">zero</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/negative" type="logic">
+      <obj_property name="ElementShortName">negative</obj_property>
+      <obj_property name="ObjectShortName">negative</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/carry" type="logic">
+      <obj_property name="ElementShortName">carry</obj_property>
+      <obj_property name="ObjectShortName">carry</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/overflow" type="logic">
+      <obj_property name="ElementShortName">overflow</obj_property>
+      <obj_property name="ObjectShortName">overflow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/div_by_zero" type="logic">
+      <obj_property name="ElementShortName">div_by_zero</obj_property>
+      <obj_property name="ObjectShortName">div_by_zero</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/pass_count" type="array">
+      <obj_property name="ElementShortName">pass_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pass_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/fail_count" type="array">
+      <obj_property name="ElementShortName">fail_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fail_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/ADD" type="array">
+      <obj_property name="ElementShortName">ADD[4:0]</obj_property>
+      <obj_property name="ObjectShortName">ADD[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/SUB" type="array">
+      <obj_property name="ElementShortName">SUB[4:0]</obj_property>
+      <obj_property name="ObjectShortName">SUB[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/INC" type="array">
+      <obj_property name="ElementShortName">INC[4:0]</obj_property>
+      <obj_property name="ObjectShortName">INC[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/DEC" type="array">
+      <obj_property name="ElementShortName">DEC[4:0]</obj_property>
+      <obj_property name="ObjectShortName">DEC[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/MUL" type="array">
+      <obj_property name="ElementShortName">MUL[4:0]</obj_property>
+      <obj_property name="ObjectShortName">MUL[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/DIV" type="array">
+      <obj_property name="ElementShortName">DIV[4:0]</obj_property>
+      <obj_property name="ObjectShortName">DIV[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/MOD" type="array">
+      <obj_property name="ElementShortName">MOD[4:0]</obj_property>
+      <obj_property name="ObjectShortName">MOD[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/AND_" type="array">
+      <obj_property name="ElementShortName">AND_[4:0]</obj_property>
+      <obj_property name="ObjectShortName">AND_[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/OR_" type="array">
+      <obj_property name="ElementShortName">OR_[4:0]</obj_property>
+      <obj_property name="ObjectShortName">OR_[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/NOT_" type="array">
+      <obj_property name="ElementShortName">NOT_[4:0]</obj_property>
+      <obj_property name="ObjectShortName">NOT_[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/XOR_" type="array">
+      <obj_property name="ElementShortName">XOR_[4:0]</obj_property>
+      <obj_property name="ObjectShortName">XOR_[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/XNOR_" type="array">
+      <obj_property name="ElementShortName">XNOR_[4:0]</obj_property>
+      <obj_property name="ObjectShortName">XNOR_[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/NAND_" type="array">
+      <obj_property name="ElementShortName">NAND_[4:0]</obj_property>
+      <obj_property name="ObjectShortName">NAND_[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/NOR_" type="array">
+      <obj_property name="ElementShortName">NOR_[4:0]</obj_property>
+      <obj_property name="ObjectShortName">NOR_[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/SHL" type="array">
+      <obj_property name="ElementShortName">SHL[4:0]</obj_property>
+      <obj_property name="ObjectShortName">SHL[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/SHR" type="array">
+      <obj_property name="ElementShortName">SHR[4:0]</obj_property>
+      <obj_property name="ObjectShortName">SHR[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/ASR" type="array">
+      <obj_property name="ElementShortName">ASR[4:0]</obj_property>
+      <obj_property name="ObjectShortName">ASR[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/ROL" type="array">
+      <obj_property name="ElementShortName">ROL[4:0]</obj_property>
+      <obj_property name="ObjectShortName">ROL[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/ROR" type="array">
+      <obj_property name="ElementShortName">ROR[4:0]</obj_property>
+      <obj_property name="ObjectShortName">ROR[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/EQ" type="array">
+      <obj_property name="ElementShortName">EQ[4:0]</obj_property>
+      <obj_property name="ObjectShortName">EQ[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/GT" type="array">
+      <obj_property name="ElementShortName">GT[4:0]</obj_property>
+      <obj_property name="ObjectShortName">GT[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/alu64_tb/LT" type="array">
+      <obj_property name="ElementShortName">LT[4:0]</obj_property>
+      <obj_property name="ObjectShortName">LT[4:0]</obj_property>
+   </wvobject>
+</wave_config>
