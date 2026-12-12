@@ -27,6 +27,6 @@ module rotate_left64 (
 );
     wire [127:0] doubled;
 
-    assign doubled = {a, a} << shamt;     // 128-bit me shift
-    assign y       = doubled[127:64];     // upar wale 64 bit = ROL ka result
+    assign doubled = {a, a} << shamt;     //shift in  128-bit 
+    assign y       = doubled[127:64];     // the upper 64 bits = result of ROL
 endmodule
