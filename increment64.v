@@ -22,7 +22,7 @@
 module increment64 (
     input  [63:0] a,
     output reg [63:0] y,
-    output reg        cout        // 1 => a sabse bada tha, wrap hoke 0 ho gaya
+    output reg        cout        // 1 => a was the largest value, it wrapped around and became 0
 );
     reg [64:0] temp;
     always @(*) begin
