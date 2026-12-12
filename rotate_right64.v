@@ -27,6 +27,6 @@ module rotate_right64 (
     wire [127:0] doubled;
 
     assign doubled = {a, a} >> shamt;
-    assign y       = doubled[63:0];       // neeche wale 64 bit = ROR ka result
+    assign y       = doubled[63:0];       // // the lower 64 bits = result of RoR 
 endmodule
 
