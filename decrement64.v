@@ -22,7 +22,7 @@
 module decrement64(
     input  [63:0] a,
     output reg [63:0] y,
-    output reg        borrow      // 1 => a = 0 tha, wrap hoke sab 1 ho gaya
+    output reg        borrow      // 1 => a was 0, it wrapped around and everything became 1
 );
     reg [64:0] temp;
     always @(*) begin
