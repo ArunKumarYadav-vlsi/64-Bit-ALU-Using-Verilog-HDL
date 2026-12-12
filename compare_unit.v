@@ -22,7 +22,7 @@
 module compare_unit (
     input  [63:0] a, b,
     input  [2:0]  op,
-    output reg [63:0] result      // sirf bit 0 meaningful, baaki 0
+    output reg [63:0] result      // sirf bit 0 meaningful, left 0
 );
     wire eq, gt, lt;
 
