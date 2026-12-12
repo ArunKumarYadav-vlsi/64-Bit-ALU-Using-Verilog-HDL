@@ -20,11 +20,11 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 module divider64 (
-    input  [63:0] a,                 // dividend (jise baantna hai)
-    input  [63:0] b,                 // divisor (jis se baantna hai)
+    input  [63:0] a,                 // dividend (the number that has to be divided)
+    input  [63:0] b,                 // divisor (the number we divide by)
     output reg [63:0] quotient,
     output reg [63:0] remainder,
-    output reg        div_by_zero    // 1 => b = 0 tha
+    output reg        div_by_zero    // 1 => b was 0
 );
     always @(*) begin
         if (b == 64'd0) begin
