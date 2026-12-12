@@ -21,7 +21,7 @@
 
 module shift_unit (
     input  [63:0] a,
-    input  [5:0]  shamt,          // alu64 me b[5:0] yahan aayega
+    input  [5:0]  shamt,          // in alu64, b[5:0] will come here
     input  [2:0]  op,
     output reg [63:0] result
 );
